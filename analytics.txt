@@ -1,0 +1,34 @@
+URBAN MOBILITY INTELLIGENCE PLATFORM. 
+
+Business problem
+Ride-hailing companies and urban transport authorities need to understand where, when and why transportation demand changes. Poor demand planning can result in vehicle shortages, inefficient allocation and long passenger waiting times.
+
+Mission: Build a mobility intelligence platform that identifies demand hotspots, predicts peak demand and recommends where transportation resources should be allocated.
+
+Datasets
+NYC Taxi & Limousine Commission Trip Records
+NYC Citywide Mobility Survey
+ 
+Analytical questions
+Which locations experience the highest transportation demand during different hours?
+How do trip duration and distance vary across geographical zones?
+Which zones show recurring demand peaks and potential supply-demand imbalances?
+Can historical patterns help forecast demand for the next 24 hours?
+
+Tech stack
+SQL: PostgreSQL, CTEs, window functions
+Python: Pandas, NumPy, SciPy
+Visualization: Power BI or Plotly
+Geospatial: GeoPandas, Folium
+Forecasting: Statsmodels
+Deployment: Streamlit
+
+Key metrics / KPIs
+Trips per hour
+Average trip duration
+Average trip distance
+Peak-hour demand index
+Zone-wise demand concentration
+Forecast error (MAE/RMSE)
+Recruiter standout factor
+Build an interactive city map that displays demand hotspots and a 24-hour demand forecast. Add a recommendation engine that identifies five zones requiring additional transportation capacity
