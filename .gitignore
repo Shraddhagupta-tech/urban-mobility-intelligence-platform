@@ -1,0 +1,11 @@
+# Large dataset files
+data/raw/*.parquet
+data/cleaned/*.parquet
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.env
